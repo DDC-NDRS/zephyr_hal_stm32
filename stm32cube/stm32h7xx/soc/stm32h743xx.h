@@ -2054,7 +2054,7 @@ typedef struct
 
 } GPV_TypeDef;
 
-#if defined(_MSC_VER) /* #CUSTOM@NDRS */
+#if (__GTEST == 1) /* #CUSTOM@NDRS host test: register stub */
 #include "mcu_reg_stub.h"
 #endif
 
@@ -2113,7 +2113,7 @@ typedef struct
 #define MDMA_BASE             (D1_AHB1PERIPH_BASE + 0x0000UL)
 #define DMA2D_BASE            (D1_AHB1PERIPH_BASE + 0x1000UL)
 #define JPGDEC_BASE           (D1_AHB1PERIPH_BASE + 0x3000UL)
-#if defined(_MSC_VER) /* #CUSTOM@NDRS */
+#if (__GTEST == 1) /* #CUSTOM@NDRS host test: register stub */
 #define FLASH_R_BASE          ((uintptr_t)ut_mcu_flash_r_ptr)
 #else
 #define FLASH_R_BASE          (D1_AHB1PERIPH_BASE + 0x2000UL)
@@ -2130,7 +2130,7 @@ typedef struct
 #define DMA1_BASE               (D2_AHB1PERIPH_BASE + 0x0000UL)
 #define DMA2_BASE               (D2_AHB1PERIPH_BASE + 0x0400UL)
 #define DMAMUX1_BASE            (D2_AHB1PERIPH_BASE + 0x0800UL)
-#if defined(_MSC_VER) /* #CUSTOM@NDRS */
+#if (__GTEST == 1) /* #CUSTOM@NDRS host test: register stub */
 #define ADC1_BASE               ((uintptr_t)ut_mcu_adc1_ptr)
 #define ADC2_BASE               ((uintptr_t)ut_mcu_adc2_ptr)
 #define ADC12_COMMON_BASE       ((uintptr_t)ut_mcu_adc12_common_ptr)
@@ -2140,7 +2140,7 @@ typedef struct
 #define ADC12_COMMON_BASE       (D2_AHB1PERIPH_BASE + 0x2300UL)
 #endif
 
-#if defined(_MSC_VER) /* #CUSTOM@NDRS */
+#if (__GTEST == 1) /* #CUSTOM@NDRS host test: register stub */
 #define ETH_BASE                ((uintptr_t)ut_mcu_eth_ptr)
 #else
 #define ETH_BASE                (D2_AHB1PERIPH_BASE + 0x8000UL)
@@ -2172,7 +2172,7 @@ typedef struct
 #define RAMECC2_BASE          (D2_AHB2PERIPH_BASE + 0x3000UL)
 
 /*!< D3_AHB1PERIPH peripherals */
-#if defined(_MSC_VER) /* #CUSTOM@NDRS */
+#if (__GTEST == 1) /* #CUSTOM@NDRS host test: register stub */
 #define GPIOA_BASE            ((uintptr_t)ut_mcu_gpio_a_ptr)
 #define GPIOB_BASE            ((uintptr_t)ut_mcu_gpio_b_ptr)
 #define GPIOC_BASE            ((uintptr_t)ut_mcu_gpio_c_ptr)
@@ -2198,7 +2198,7 @@ typedef struct
 #define GPIOK_BASE            (D3_AHB1PERIPH_BASE + 0x2800UL)
 #endif
 
-#if defined(_MSC_VER) /* #CUSTOM@NDRS */
+#if (__GTEST == 1) /* #CUSTOM@NDRS host test: register stub */
 #define RCC_BASE              ((uintptr_t)ut_mcu_rcc_ptr)
 #define PWR_BASE              ((uintptr_t)ut_mcu_pwr_ptr)
 #define CRC_BASE              ((uintptr_t)ut_mcu_crc_ptr)
@@ -2210,7 +2210,7 @@ typedef struct
 #define BDMA_BASE             (D3_AHB1PERIPH_BASE + 0x5400UL)
 #define DMAMUX2_BASE          (D3_AHB1PERIPH_BASE + 0x5800UL)
 
-#if defined(_MSC_VER) /* #CUSTOM@NDRS */
+#if (__GTEST == 1) /* #CUSTOM@NDRS host test: register stub */
 #define ADC3_BASE             ((uintptr_t)ut_mcu_adc3_ptr)
 #define ADC3_COMMON_BASE      ((uintptr_t)ut_mcu_adc3_common_ptr)
 #else
@@ -2309,14 +2309,14 @@ typedef struct
 
 
 /*!< D3_APB1PERIPH peripherals */
-#if defined(_MSC_VER) /* #CUSTOM@NDRS */
+#if (__GTEST == 1) /* #CUSTOM@NDRS host test: register stub */
 #define EXTI_BASE             ((uintptr_t)ut_mcu_exti_ptr)
 #else
 #define EXTI_BASE             (D3_APB1PERIPH_BASE + 0x0000UL)
 #endif
 #define EXTI_D1_BASE          (EXTI_BASE + 0x0080UL)
 #define EXTI_D2_BASE          (EXTI_BASE + 0x00C0UL)
-#if defined(_MSC_VER) /* #CUSTOM@NDRS */
+#if (__GTEST == 1) /* #CUSTOM@NDRS host test: register stub */
 #define SYSCFG_BASE           ((uintptr_t)ut_mcu_syscfg_ptr)
 #else
 #define SYSCFG_BASE           (D3_APB1PERIPH_BASE + 0x0400UL)
@@ -2332,7 +2332,7 @@ typedef struct
 #define COMP1_BASE            (COMP12_BASE + 0x0CUL)
 #define COMP2_BASE            (COMP12_BASE + 0x10UL)
 #define VREFBUF_BASE          (D3_APB1PERIPH_BASE + 0x3C00UL)
-#if defined(_MSC_VER) /* #CUSTOM@NDRS */
+#if (__GTEST == 1) /* #CUSTOM@NDRS host test: register stub */
 #define RTC_BASE              ((uintptr_t)ut_mcu_rtc_ptr)
 #else
 #define RTC_BASE              (D3_APB1PERIPH_BASE + 0x4000UL)
@@ -2432,7 +2432,7 @@ typedef struct
 #define FMC_Bank5_6_R_BASE    (FMC_R_BASE + 0x0140UL)
 
 /* Debug MCU registers base address */
-#if defined(_MSC_VER) /* #CUSTOM@NDRS */
+#if (__GTEST == 1) /* #CUSTOM@NDRS host test: register stub */
 #define DBGMCU_BASE           ((uintptr_t)ut_mcu_dbgmcu_ptr)
 #else
 #define DBGMCU_BASE           (0x5C001000UL)
