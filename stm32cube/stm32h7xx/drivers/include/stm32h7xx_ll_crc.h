@@ -31,6 +31,10 @@ extern "C" {
   * @{
   */
 
+#if defined(CRC) && !defined(CRCx)      /* #CUSTOM@NDRS */
+#define CRCx    CRC
+#endif
+
 #if defined(CRCx)   /* #CUSTOM@NDRS */
 
 /** @defgroup CRC_LL CRC
